@@ -1,25 +1,29 @@
-# Tammy_Azerbaijan-subtitle
-English to Azerbaijani subtitle translation, synchronization and video localization project.
-
-# Tammy – Azerbaijani Subtitle Project
+# English to Azerbaijani Subtitle Translation
 
 ## Project Overview
-An audiovisual subtitling project featuring Azerbaijani subtitles for an English-language video.
+This project demonstrates English to Azerbaijani subtitle translation and video localization.
 
-## Services
-- English to Azerbaijani subtitle translation
+The video features an English-language conversation translated into Azerbaijani with carefully formatted subtitles.
+
+## Services Demonstrated
+- English to Azerbaijani translation
+- Subtitle creation and editing
 - SRT subtitle formatting
-- Subtitle synchronization
-- Video subtitling
-- Burned-in subtitles
+- Subtitle timing and synchronization
+- Two-line subtitle formatting
+- Video subtitling and localization
 
 ## Tools Used
 - Subtitle Edit
 - HandBrake
+- GitHub
 
-## Output
-- Azerbaijani SRT subtitle file
-- MP4 video with embedded subtitles
+## Project Files
+- `Tammy_Azerbaycan_2setir.srt` – Azerbaijani subtitle file.
+- MP4 video – Final video with burned-in Azerbaijani subtitles.
 
-## Language
-English → Azerbaijani
+## Language Pair
+**English → Azerbaijani**
+
+## Portfolio Sample
+[Watch the subtitled video](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
