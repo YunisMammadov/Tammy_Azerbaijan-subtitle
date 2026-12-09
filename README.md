@@ -26,4 +26,6 @@ The video features an English-language conversation translated into Azerbaijani 
 **English → Azerbaijani**
 
 ## Portfolio Sample
-[Watch the subtitled video](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+
+
+https://drive.google.com/file/d/13O7cAoUxE-uFhlA0kK16hPbbkb7qwwaE/view?usp=sharing
